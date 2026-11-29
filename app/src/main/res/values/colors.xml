@@ -3,15 +3,22 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="gradient_top">#D1C0EC</color>
-    <color name="gradient_center">#C9C9D0</color>
-    <color name="gradient_bottom">#B6CCA5</color>
+    <!-- Degradado más morado con gris -->
+    <color name="gradient_top">#9D7CE0</color>
+    <color name="gradient_center">#8B75B8</color>
+    <color name="gradient_bottom">#7E7B8A</color>
 
-    <color name="purple_primary">#6750A4</color>
-    <color name="purple_dark">#4A3880</color>
-    <color name="charcoal">#333333</color>
-    <color name="input_bg">#F3F3F6</color>
-    <color name="input_hint">#5E5E66</color>
-    <color name="button_outlined_bg">#4D8E8E9E</color>
-    <color name="button_pressed">#EDE7F6</color>
+    <!-- Paleta morado intenso y gris -->
+    <color name="purple_primary">#5B21B6</color>
+    <color name="purple_dark">#3B0764</color>
+    <color name="purple_light">#D8B4FE</color>
+    <color name="gray_secondary">#6B6878</color>
+    <color name="gray_light">#E5E3EB</color>
+    <color name="gray_dark">#363440</color>
+
+    <color name="charcoal">#2A2633</color>
+    <color name="input_bg">#F4F0FA</color>
+    <color name="input_hint">#655E73</color>
+    <color name="button_outlined_bg">#556D5D8A</color>
+    <color name="button_pressed">#E9D5FF</color>
 </resources>

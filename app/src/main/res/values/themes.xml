@@ -1,8 +1,14 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Base theme without ActionBar (used by Login). -->
     <style name="Base.Theme.Nicestart" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/purple_primary</item>
         <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/purple_light</item>
+        <item name="colorOnPrimaryContainer">@color/purple_dark</item>
+        <item name="colorSecondary">@color/gray_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/gray_light</item>
+        <item name="colorOnSecondaryContainer">@color/gray_dark</item>
         <item name="android:statusBarColor">@color/purple_dark</item>
     </style>
 
@@ -17,8 +23,15 @@
     <style name="Theme.Nicestart.ActionBar" parent="Theme.Material3.DayNight">
         <item name="colorPrimary">@color/purple_primary</item>
         <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/purple_light</item>
+        <item name="colorOnPrimaryContainer">@color/purple_dark</item>
+        <item name="colorSecondary">@color/gray_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/gray_light</item>
+        <item name="colorOnSecondaryContainer">@color/gray_dark</item>
         <item name="android:statusBarColor">@color/purple_dark</item>
         <item name="actionBarStyle">@style/NicestartActionBar</item>
+        <item name="colorControlNormal">@color/white</item>
     </style>
 
     <style name="NicestartActionBar" parent="Widget.Material3.ActionBar.Solid">
