@@ -13,7 +13,10 @@ class Signup : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_signup)
 
-        supportActionBar?.title = getString(R.string.title_activity_signup)
+        supportActionBar?.apply {
+            title = getString(R.string.title_activity_signup)
+            setDisplayHomeAsUpEnabled(true)
+        }
 
         val logo = findViewById<ImageView>(R.id.logo)
         val fadeIn = AnimationUtils.loadAnimation(this, R.anim.fadein)
@@ -23,13 +26,20 @@ class Signup : AppCompatActivity() {
         val btnCancel = findViewById<Button>(R.id.btnCancel)
 
         btnSignup.setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
+            val intent = Intent(this, MainActivity::class.java).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            }
             startActivity(intent)
+            finish()
         }
 
         btnCancel.setOnClickListener {
-            val intent = Intent(this, Login::class.java)
-            startActivity(intent)
+            finish()
         }
+    }
+
+    override fun onSupportNavigateUp(): Boolean {
+        finish()
+        return true
     }
 }
