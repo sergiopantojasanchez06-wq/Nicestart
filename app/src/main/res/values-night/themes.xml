@@ -1,7 +1,21 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base theme without ActionBar (used by Login). -->
     <style name="Base.Theme.Nicestart" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_dark</item>
+    </style>
+
+    <style name="Theme.Nicestart.NoActionBar" parent="Theme.Nicestart">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Theme with ActionBar (used by MainActivity and Signup). -->
+    <style name="Theme.Nicestart.ActionBar" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_dark</item>
+        <item name="actionBarStyle">@style/NicestartActionBar</item>
     </style>
 </resources>
