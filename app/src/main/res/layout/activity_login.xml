@@ -11,7 +11,7 @@
     <ImageView
         android:id="@+id/logo"
         style="@style/NicestartLogo"
-        android:layout_marginTop="72dp"
+        android:layout_marginTop="52dp"
         android:contentDescription="@string/logo_desc"
         android:src="@drawable/ic_thunder"
         app:layout_constraintEnd_toEndOf="parent"
@@ -23,7 +23,7 @@
         style="@style/NicestartTextInputLayout"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="48dp"
+        android:layout_marginTop="40dp"
         android:hint="@string/username"
         app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
         app:layout_constraintStart_toStartOf="@id/guidelineStart"
@@ -42,7 +42,7 @@
         style="@style/NicestartTextInputLayout"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="8dp"
         android:hint="@string/password"
         app:endIconMode="password_toggle"
         app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
@@ -61,7 +61,7 @@
         android:id="@+id/btnLogin"
         style="@style/NicestartButtonPrimary"
         android:layout_width="0dp"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="14dp"
         android:text="@string/login"
         app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
         app:layout_constraintStart_toStartOf="@id/guidelineStart"
@@ -71,7 +71,7 @@
         android:id="@+id/btnSignup"
         style="@style/NicestartButtonOutlined"
         android:layout_width="0dp"
-        android:layout_marginTop="10dp"
+        android:layout_marginTop="8dp"
         android:text="@string/signup"
         app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
         app:layout_constraintStart_toStartOf="@id/guidelineStart"
@@ -82,13 +82,13 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        app:layout_constraintGuide_percent="0.14" />
+        app:layout_constraintGuide_percent="0.16" />
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guidelineEnd"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        app:layout_constraintGuide_percent="0.86" />
+        app:layout_constraintGuide_percent="0.84" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

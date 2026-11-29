@@ -2,8 +2,8 @@
 <resources>
 
     <style name="NicestartLogo">
-        <item name="android:layout_width">76dp</item>
-        <item name="android:layout_height">76dp</item>
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">64dp</item>
         <item name="android:scaleType">fitCenter</item>
         <item name="android:contentDescription">@string/logo_desc</item>
     </style>
@@ -14,43 +14,51 @@
         <item name="boxStrokeWidth">0dp</item>
         <item name="boxStrokeWidthFocused">2dp</item>
         <item name="boxStrokeColor">@color/purple_primary</item>
-        <item name="boxCornerRadiusTopStart">6dp</item>
-        <item name="boxCornerRadiusTopEnd">6dp</item>
-        <item name="boxCornerRadiusBottomStart">6dp</item>
-        <item name="boxCornerRadiusBottomEnd">6dp</item>
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
         <item name="hintTextColor">@color/purple_primary</item>
         <item name="android:textColorHint">@color/input_hint</item>
     </style>
 
     <style name="NicestartTextInputEditText">
         <item name="android:textColor">@color/charcoal</item>
-        <item name="android:textSize">16sp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
         <item name="android:maxLines">1</item>
         <item name="android:singleLine">true</item>
     </style>
 
     <style name="NicestartButtonPrimary" parent="Widget.Material3.Button">
-        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
         <item name="backgroundTint">@color/button_primary_bg</item>
         <item name="android:textColor">@color/purple_primary</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">13sp</item>
+        <item name="android:textSize">12sp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:letterSpacing">0.06</item>
-        <item name="cornerRadius">8dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="cornerRadius">6dp</item>
     </style>
 
     <style name="NicestartButtonOutlined" parent="Widget.Material3.Button.OutlinedButton">
-        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
         <item name="backgroundTint">@color/button_outlined_bg</item>
         <item name="android:textColor">@color/purple_primary</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">13sp</item>
+        <item name="android:textSize">12sp</item>
         <item name="android:textAllCaps">true</item>
-        <item name="android:letterSpacing">0.06</item>
+        <item name="android:letterSpacing">0.05</item>
         <item name="strokeColor">@color/purple_primary</item>
-        <item name="strokeWidth">1.5dp</item>
-        <item name="cornerRadius">8dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">6dp</item>
     </style>
 
 </resources>
